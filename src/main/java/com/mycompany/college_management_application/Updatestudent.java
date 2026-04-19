@@ -240,8 +240,7 @@ public class Updatestudent extends javax.swing.JFrame {
         
         try{
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/college_management_system" , "root" , "mali3187");
-            String query = "UPDATE student SET "+ s_column_name + " = ? WHERE  roll_no = ?";
+Connection con = DriverManager.getConnection("jdbc:mysql://sql12.freesqldatabase.com:3306/sql12823667" , "sql12823667" , "29rla3hJYd");            String query = "UPDATE student SET "+ s_column_name + " = ? WHERE  roll_no = ?";
             PreparedStatement pstm = con.prepareStatement(query);
             if(s_column_name == "roll_no"){
                 pstm.setString(1, s_column_name); 
@@ -270,8 +269,7 @@ public class Updatestudent extends javax.swing.JFrame {
         // TODO add your handling code here:
         try{
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/college_management_system" , "root" , "mali3187");
-            String query = "SELECT * FROM student;";
+Connection con = DriverManager.getConnection("jdbc:mysql://sql12.freesqldatabase.com:3306/sql12823667" , "sql12823667" , "29rla3hJYd");            String query = "SELECT * FROM student;";
             PreparedStatement pmst = con.prepareStatement(query);
             ResultSet rs = pmst.executeQuery();
             DefaultTableModel model = (DefaultTableModel)table.getModel();

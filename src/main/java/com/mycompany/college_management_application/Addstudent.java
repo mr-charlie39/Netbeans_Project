@@ -197,8 +197,7 @@ public class Addstudent extends javax.swing.JFrame {
         try{
             
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/college_management_system" , "root" , "mali3187");
-            
+Connection con = DriverManager.getConnection("jdbc:mysql://sql12.freesqldatabase.com:3306/sql12823667" , "sql12823667" , "29rla3hJYd");             
             String query = "Insert INTO student VALUES ( ? , ? , ? , ?);";
             
             PreparedStatement psmt = con.prepareStatement(query);

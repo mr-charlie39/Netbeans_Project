@@ -165,8 +165,7 @@ public class Student_search extends javax.swing.JFrame {
         try{
             model.setRowCount(0);
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/college_management_system" , "root" , "mali3187");
-            
+Connection con = DriverManager.getConnection("jdbc:mysql://sql12.freesqldatabase.com:3306/sql12823667" , "sql12823667" , "29rla3hJYd");            
             String query = "SELECT * FROM student WHERE roll_no = ? ";
             PreparedStatement pmst = con.prepareStatement(query);
             pmst.setString(1, s_roll_no);
